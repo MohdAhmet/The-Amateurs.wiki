@@ -1,4 +1,4 @@
-Welcome to the Noobs wiki!
+Welcome to the "The Amateurs" wiki!
 
 **Name of the group**
 The Amateurs 
